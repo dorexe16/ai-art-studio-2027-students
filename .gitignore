@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+.DS_Store
+wandb/
+
+# Created by the app.
+outputs/
+
+# Datasets, checkpoints, and your own photos stay out of git.
+# Only the README in each folder is committed.
+data/*
+!data/README.md
+student/checkpoints/*
+!student/checkpoints/README.md
+materials/content/*
+!materials/content/README.md
+*.pt
+*.pth
+*.ckpt
+*.safetensors
